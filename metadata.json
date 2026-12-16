@@ -1,0 +1,8 @@
+{
+  "name": "Web Zone",
+  "description": "Web Zone Win Go color and number prediction arena with live rounds, automated payout optimization, and admin operations console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
